@@ -34,7 +34,7 @@ Follow these steps to run the project on your computer:
 
 1. **Clone the Project**:
    ```bash
-   git clone https://github.com/SauRavRwT/Canteen-Management.git
+   git clone https://github.com/shubhamPatidar930/CANTEEN-MANAGEMENT-MAIN.git
    ```
 
 2. **Go to the Project Folder**:
